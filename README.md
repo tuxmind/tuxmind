@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @tuxmind
+- 👋 Hi, I’m @ijoysoftware
 - 👀 I’m interested in coding Python
 - 🌱 My repository: https://github.com/ijoysoftware/DDoS-Ripper/ :)
 - 💞️ Feel free to share/clone/make pull request
