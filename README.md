@@ -2,4 +2,4 @@
 - 👀 I’m interested in coding Python
 - 🌱 My repository: https://github.com/tuxmind/DDoS-Ripper/ :)
 - 💞️ Feel free to share/clone/make pull request
-- 📫 tuxmindev@protonmail.com
+- 📫 ijoysoftware@proton.me
