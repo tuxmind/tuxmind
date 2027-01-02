@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @tuxmind
 - 👀 I’m interested in coding Python
-- 🌱 My repository: https://github.com/tuxmind/DDoS-Ripper/ :)
+- 🌱 My repository: https://github.com/ijoysoftware/DDoS-Ripper/ :)
 - 💞️ Feel free to share/clone/make pull request
-- 📫 ijoysoftware@proton.me
+- 📫 ijoydev@protonmail.com
